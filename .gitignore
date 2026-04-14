@@ -1,0 +1,7 @@
+*.o
+*.out
+*.dSYM/
+banking-system-simulation
+.DS_Store
+.idea/
+.vscode/
